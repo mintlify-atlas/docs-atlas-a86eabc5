@@ -1,0 +1,86 @@
+{
+  "projectType": "general",
+  "projectName": "GoDis",
+  "projectDescription": "A lightweight Redis implementation built from scratch in Go for educational purposes",
+  "theme": "aspen",
+  "primaryColor": "#DC382D",
+  "lightColor": "#FF6B6B",
+  "darkColor": "#A02D24",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/resp-protocol",
+              "concepts/persistence",
+              "concepts/concurrency"
+            ]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/basic-usage",
+              "examples/hash-operations"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Commands",
+            "pages": [
+              "api/commands/ping",
+              "api/commands/set",
+              "api/commands/get",
+              "api/commands/hset",
+              "api/commands/hget",
+              "api/commands/hgetall"
+            ]
+          },
+          {
+            "group": "Internal Components",
+            "pages": [
+              "api/components/resp",
+              "api/components/writer",
+              "api/components/aof",
+              "api/components/handlers"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "RESP protocol implementation (parser and serializer)",
+    "Core Redis commands (PING, SET, GET, HSET, HGET, HGETALL)",
+    "Append-Only File (AOF) persistence mechanism",
+    "Thread-safe concurrent operations with RWMutex",
+    "TCP server listening on port 6969",
+    "Educational codebase demonstrating Redis internals"
+  ],
+  "publicApiSurface": [
+    "PING - Test server connectivity",
+    "SET key value - Set a string key-value pair",
+    "GET key - Retrieve a string value",
+    "HSET hash field value - Set a field in a hash",
+    "HGET hash field - Get a field from a hash",
+    "HGETALL hash - Get all fields and values from a hash",
+    "NewResp(rd io.Reader) *Resp - Create RESP protocol reader",
+    "NewWriter(w io.Writer) *Writer - Create RESP protocol writer",
+    "NewAof(path string) (*Aof, error) - Create AOF persistence handler",
+    "Value.Marshal() []byte - Marshal Value to RESP bytes"
+  ]
+}
